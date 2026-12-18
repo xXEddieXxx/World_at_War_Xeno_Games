@@ -1,0 +1,1527 @@
+<?xml version="1.0" encoding="UTF-8"?><game>
+    <info name="XenoGames World At War"/>
+    <attachmentList>
+        <attachment attachTo="infantry" javaClass="games.strategy.triplea.attachments.UnitAttachment" name="unitAttachment" type="unitType">
+            <option name="movement" value="1"/>
+            <option name="transportCost" value="2"/>
+            <option name="isInfantry" value="true"/>
+            <option name="attack" value="1"/>
+            <option name="defense" value="2"/>
+            <option name="artillerySupportable" value="true"/>
+        </attachment>
+        <attachment attachTo="artillery" javaClass="games.strategy.triplea.attachments.UnitAttachment" name="unitAttachment" type="unitType">
+            <option name="movement" value="1"/>
+            <option name="transportCost" value="3"/>
+            <option name="attack" value="2"/>
+            <option name="defense" value="2"/>
+            <option name="artillery" value="true"/>
+        </attachment>
+        <attachment attachTo="armour" javaClass="games.strategy.triplea.attachments.UnitAttachment" name="unitAttachment" type="unitType">
+            <option name="movement" value="2"/>
+            <option name="transportCost" value="3"/>
+            <option name="canBlitz" value="true"/>
+            <option name="attack" value="3"/>
+            <option name="defense" value="3"/>
+        </attachment>
+        <attachment attachTo="fighter" javaClass="games.strategy.triplea.attachments.UnitAttachment" name="unitAttachment" type="unitType">
+            <option name="movement" value="4"/>
+            <option name="carrierCost" value="1"/>
+            <option name="isAir" value="true"/>
+            <option name="attack" value="3"/>
+            <option name="defense" value="4"/>
+        </attachment>
+        <attachment attachTo="bomber" javaClass="games.strategy.triplea.attachments.UnitAttachment" name="unitAttachment" type="unitType">
+            <option name="movement" value="6"/>
+            <option name="isAir" value="true"/>
+            <option name="attack" value="4"/>
+            <option name="defense" value="1"/>
+            <option name="isStrategicBomber" value="true"/>
+        </attachment>
+        <attachment attachTo="transport" javaClass="games.strategy.triplea.attachments.UnitAttachment" name="unitAttachment" type="unitType">
+            <option name="movement" value="2"/>
+            <option name="isSea" value="true"/>
+            <option name="transportCapacity" value="5"/>
+            <option name="attack" value="0"/>
+            <option name="defense" value="0"/>
+        </attachment>
+        <attachment attachTo="submarine" javaClass="games.strategy.triplea.attachments.UnitAttachment" name="unitAttachment" type="unitType">
+            <option name="isSub" value="true"/>
+            <option name="movement" value="2"/>
+            <option name="isSea" value="true"/>
+            <option name="attack" value="2"/>
+            <option name="defense" value="1"/>
+        </attachment>
+        <attachment attachTo="destroyer" javaClass="games.strategy.triplea.attachments.UnitAttachment" name="unitAttachment" type="unitType">
+            <option name="movement" value="2"/>
+            <option name="isSea" value="true"/>
+            <option name="attack" value="2"/>
+            <option name="defense" value="2"/>
+            <option name="isDestroyer" value="true"/>
+        </attachment>
+        <attachment attachTo="cruiser" javaClass="games.strategy.triplea.attachments.UnitAttachment" name="unitAttachment" type="unitType">
+            <option name="movement" value="2"/>
+            <option name="isSea" value="true"/>
+            <option name="attack" value="3"/>
+            <option name="defense" value="3"/>
+            <option name="canBombard" value="true"/>
+        </attachment>
+        <attachment attachTo="carrier" javaClass="games.strategy.triplea.attachments.UnitAttachment" name="unitAttachment" type="unitType">
+            <option name="carrierCapacity" value="2"/>
+            <option name="movement" value="2"/>
+            <option name="isSea" value="true"/>
+            <option name="attack" value="1"/>
+            <option name="defense" value="2"/>
+        </attachment>
+        <attachment attachTo="battleship" javaClass="games.strategy.triplea.attachments.UnitAttachment" name="unitAttachment" type="unitType">
+            <option name="movement" value="2"/>
+            <option name="isSea" value="true"/>
+            <option name="attack" value="4"/>
+            <option name="defense" value="4"/>
+            <option name="canBombard" value="true"/>
+            <option name="hitPoints" value="2"/>
+        </attachment>
+        <attachment attachTo="aaGun" javaClass="games.strategy.triplea.attachments.UnitAttachment" name="unitAttachment" type="unitType">
+            <option name="isAA" value="true"/>
+            <option name="transportCost" value="3"/>
+            <option name="movement" value="1"/>
+        </attachment>
+        <attachment attachTo="factory" javaClass="games.strategy.triplea.attachments.UnitAttachment" name="unitAttachment" type="unitType">
+            <option name="isFactory" value="true"/>
+        </attachment>
+        <attachment attachTo="Greenland" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory"/>
+        <attachment attachTo="Iceland" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="1"/>
+        </attachment>
+        <attachment attachTo="Norway" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="1"/>
+        </attachment>
+        <attachment attachTo="Finland" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="1"/>
+        </attachment>
+        <attachment attachTo="Karelia" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="2"/>
+        </attachment>
+        <attachment attachTo="Komi" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="1"/>
+        </attachment>
+        <attachment attachTo="Ural" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="2"/>
+        </attachment>
+        <attachment attachTo="Yakut" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="1"/>
+        </attachment>
+        <attachment attachTo="Kamchatka" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="1"/>
+        </attachment>
+        <attachment attachTo="Eire" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="1"/>
+        </attachment>
+        <attachment attachTo="N. Ireland" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="0"/>
+        </attachment>
+        <attachment attachTo="Great Britain" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="8"/>
+            <option name="capital" value="British"/>
+        </attachment>
+        <attachment attachTo="Sweden" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="4"/>
+        </attachment>
+        <attachment attachTo="Poland" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="3"/>
+        </attachment>
+        <attachment attachTo="White Russia" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="2"/>
+        </attachment>
+        <attachment attachTo="Orel" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="2"/>
+        </attachment>
+        <attachment attachTo="Russia" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="8"/>
+            <option name="capital" value="Russians"/>
+        </attachment>
+        <attachment attachTo="Soviet Far East" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="2"/>
+        </attachment>
+        <attachment attachTo="Alaska" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="2"/>
+        </attachment>
+        <attachment attachTo="Western Canada" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="1"/>
+        </attachment>
+        <attachment attachTo="Central Canada" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="3"/>
+        </attachment>
+        <attachment attachTo="Eastern Canada" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="1"/>
+        </attachment>
+        <attachment attachTo="France" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="6"/>
+            <option name="capital" value="French"/>
+        </attachment>
+        <attachment attachTo="Germany" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="10"/>
+            <option name="capital" value="Germans"/>
+        </attachment>
+        <attachment attachTo="Ukraine" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="3"/>
+        </attachment>
+        <attachment attachTo="Georiga" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="3"/>
+        </attachment>
+        <attachment attachTo="Uzbek" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="1"/>
+        </attachment>
+        <attachment attachTo="Kazak" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="1"/>
+        </attachment>
+        <attachment attachTo="Mongolia" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="1"/>
+        </attachment>
+        <attachment attachTo="Buryat" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="1"/>
+        </attachment>
+        <attachment attachTo="Manchuria" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="3"/>
+        </attachment>
+        <attachment attachTo="Portugal" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="1"/>
+        </attachment>
+        <attachment attachTo="Spain" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="3"/>
+        </attachment>
+        <attachment attachTo="Switzerland" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="3"/>
+        </attachment>
+        <attachment attachTo="Italy" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="4"/>
+        </attachment>
+        <attachment attachTo="Balkans" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="3"/>
+        </attachment>
+        <attachment attachTo="Romania" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="4"/>
+        </attachment>
+        <attachment attachTo="Turkey" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="3"/>
+        </attachment>
+        <attachment attachTo="Turkmen" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="2"/>
+        </attachment>
+        <attachment attachTo="Tsinghai" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="1"/>
+        </attachment>
+        <attachment attachTo="Shensi" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="2"/>
+        </attachment>
+        <attachment attachTo="Hopeh" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="2"/>
+        </attachment>
+        <attachment attachTo="Korea" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="4"/>
+        </attachment>
+        <attachment attachTo="Japan" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="8"/>
+            <option name="capital" value="Japanese"/>
+        </attachment>
+        <attachment attachTo="Midway Island" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="0"/>
+        </attachment>
+        <attachment attachTo="Western United States" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="10"/>
+        </attachment>
+        <attachment attachTo="Eastern United States" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="12"/>
+            <option name="capital" value="USA"/>
+        </attachment>
+        <attachment attachTo="Azores" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="0"/>
+        </attachment>
+        <attachment attachTo="Gibralta" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="0"/>
+        </attachment>
+        <attachment attachTo="Morocco" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="1"/>
+        </attachment>
+        <attachment attachTo="Algeria" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="1"/>
+        </attachment>
+        <attachment attachTo="Cyprus" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="0"/>
+        </attachment>
+        <attachment attachTo="Trans Jordan" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="1"/>
+        </attachment>
+        <attachment attachTo="Syria" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="1"/>
+        </attachment>
+        <attachment attachTo="Iraq" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="1"/>
+        </attachment>
+        <attachment attachTo="Persia" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="1"/>
+        </attachment>
+        <attachment attachTo="Pakistan" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="1"/>
+        </attachment>
+        <attachment attachTo="Afghanistan" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="1"/>
+        </attachment>
+        <attachment attachTo="Tibet" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="1"/>
+        </attachment>
+        <attachment attachTo="Sinkiang" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="2"/>
+        </attachment>
+        <attachment attachTo="Kwangsi" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="3"/>
+        </attachment>
+        <attachment attachTo="Kwangtung" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="3"/>
+        </attachment>
+        <attachment attachTo="Marcus island" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="0"/>
+        </attachment>
+        <attachment attachTo="Central America" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="1"/>
+        </attachment>
+        <attachment attachTo="West Indies" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="1"/>
+        </attachment>
+        <attachment attachTo="Libya" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="1"/>
+        </attachment>
+        <attachment attachTo="Egypt" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="2"/>
+        </attachment>
+        <attachment attachTo="Saudi Arabia" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="1"/>
+        </attachment>
+        <attachment attachTo="India" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="3"/>
+        </attachment>
+        <attachment attachTo="Burma" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="2"/>
+        </attachment>
+        <attachment attachTo="Thailand" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="3"/>
+        </attachment>
+        <attachment attachTo="French Indochina" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="2"/>
+        </attachment>
+        <attachment attachTo="The Philippines" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="3"/>
+        </attachment>
+        <attachment attachTo="Okinawa" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="1"/>
+        </attachment>
+        <attachment attachTo="Wake Island" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="0"/>
+        </attachment>
+        <attachment attachTo="Hawaii" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="1"/>
+        </attachment>
+        <attachment attachTo="Mexico" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="2"/>
+        </attachment>
+        <attachment attachTo="Colombia" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="2"/>
+        </attachment>
+        <attachment attachTo="Panama" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="1"/>
+        </attachment>
+        <attachment attachTo="Venezuela" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="2"/>
+        </attachment>
+        <attachment attachTo="Rio de Oro" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="1"/>
+        </attachment>
+        <attachment attachTo="French West Africa" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="1"/>
+        </attachment>
+        <attachment attachTo="Nigeria" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="1"/>
+        </attachment>
+        <attachment attachTo="French Equitorial Africa" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="1"/>
+        </attachment>
+        <attachment attachTo="Sudan" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="1"/>
+        </attachment>
+        <attachment attachTo="Itlian East Africa" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="1"/>
+        </attachment>
+        <attachment attachTo="Ceylon" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="1"/>
+        </attachment>
+        <attachment attachTo="Malaya" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="1"/>
+        </attachment>
+        <attachment attachTo="Borneo-celebes" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="1"/>
+        </attachment>
+        <attachment attachTo="Christmas Islands" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="0"/>
+        </attachment>
+        <attachment attachTo="Peru" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="2"/>
+        </attachment>
+        <attachment attachTo="Brazil" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="2"/>
+        </attachment>
+        <attachment attachTo="Beligian Congo" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="1"/>
+        </attachment>
+        <attachment attachTo="Kenya" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="1"/>
+        </attachment>
+        <attachment attachTo="Maledives" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="0"/>
+        </attachment>
+        <attachment attachTo="East Indies" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="2"/>
+        </attachment>
+        <attachment attachTo="Java" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="1"/>
+        </attachment>
+        <attachment attachTo="New Guinea" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="1"/>
+        </attachment>
+        <attachment attachTo="American Samoa" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="0"/>
+        </attachment>
+        <attachment attachTo="Society Islands" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="0"/>
+        </attachment>
+        <attachment attachTo="Argentia" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="2"/>
+        </attachment>
+        <attachment attachTo="Angola" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="1"/>
+        </attachment>
+        <attachment attachTo="Rhodesia" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="1"/>
+        </attachment>
+        <attachment attachTo="Queensland" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="1"/>
+        </attachment>
+        <attachment attachTo="New Hebrides" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="0"/>
+        </attachment>
+        <attachment attachTo="Fiji Islands" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="0"/>
+        </attachment>
+        <attachment attachTo="Chile" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="2"/>
+        </attachment>
+        <attachment attachTo="South Africa" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="2"/>
+        </attachment>
+        <attachment attachTo="Mozambique" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="1"/>
+        </attachment>
+        <attachment attachTo="Madagascar" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="1"/>
+        </attachment>
+        <attachment attachTo="Seychelles" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="0"/>
+        </attachment>
+        <attachment attachTo="Western Australia" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="1"/>
+        </attachment>
+        <attachment attachTo="Eastern Australia" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="2"/>
+        </attachment>
+        <attachment attachTo="Falkland Islands" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="0"/>
+        </attachment>
+        <attachment attachTo="South Georgia Island" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="0"/>
+        </attachment>
+        <attachment attachTo="Mauritius Islands" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="0"/>
+        </attachment>
+        <attachment attachTo="New Zealand" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="1"/>
+        </attachment>
+        <attachment attachTo="Malta" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="0"/>
+        </attachment>
+        <attachment attachTo="Windward Islands" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="0"/>
+        </attachment>
+        <attachment attachTo="Cap Verde Islands" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="0"/>
+        </attachment>
+        <attachment attachTo="Solomon Islands" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="0"/>
+        </attachment>
+        <attachment attachTo="Marshal Islands" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="0"/>
+        </attachment>
+        <attachment attachTo="Caroline Islands" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" name="territoryAttachment" type="territory">
+            <option name="production" value="0"/>
+        </attachment>
+        <attachment attachTo="Allied" javaClass="games.strategy.triplea.attachments.RelationshipTypeAttachment" name="relationshipTypeAttachment" type="relationship">
+            <option name="archeType" value="allied"/>
+        </attachment>
+        <attachment attachTo="Neutral" javaClass="games.strategy.triplea.attachments.RelationshipTypeAttachment" name="relationshipTypeAttachment" type="relationship">
+            <option name="archeType" value="neutral"/>
+        </attachment>
+        <attachment attachTo="War" javaClass="games.strategy.triplea.attachments.RelationshipTypeAttachment" name="relationshipTypeAttachment" type="relationship">
+            <option name="archeType" value="war"/>
+        </attachment>
+    </attachmentList>
+    <gamePlay>
+        <delegate display="Initializing Delegates" javaClass="games.strategy.triplea.delegate.InitializationDelegate" name="initDelegate"/>
+        <delegate display="Bid Purchase" javaClass="games.strategy.triplea.delegate.BidPurchaseDelegate" name="bid"/>
+        <delegate display="Bid Placement" javaClass="games.strategy.triplea.delegate.BidPlaceDelegate" name="placeBid"/>
+        <delegate display="Research Technology" javaClass="games.strategy.triplea.delegate.TechnologyDelegate" name="tech"/>
+        <delegate display="Activate Technology" javaClass="games.strategy.triplea.delegate.TechActivationDelegate" name="tech_activation"/>
+        <delegate display="Purchase Units" javaClass="games.strategy.triplea.delegate.PurchaseDelegate" name="purchase"/>
+        <delegate display="Combat Move" javaClass="games.strategy.triplea.delegate.MoveDelegate" name="move"/>
+        <delegate display="Combat" javaClass="games.strategy.triplea.delegate.BattleDelegate" name="battle"/>
+        <delegate display="Place Units" javaClass="games.strategy.triplea.delegate.PlaceDelegate" name="place"/>
+        <delegate display="Turn Complete" javaClass="games.strategy.triplea.delegate.EndTurnDelegate" name="endTurn"/>
+        <delegate display="Round Complete" javaClass="games.strategy.triplea.delegate.EndRoundDelegate" name="endRound"/>
+        <sequence>
+            <step delegate="initDelegate" maxRunCount="1" name="gameInitDelegate"/>
+            <step delegate="bid" maxRunCount="1" name="germansBid" player="Germans"/>
+            <step delegate="placeBid" maxRunCount="1" name="germansBidPlace" player="Germans"/>
+            <step delegate="bid" maxRunCount="1" name="japaneseBid" player="Japanese"/>
+            <step delegate="placeBid" maxRunCount="1" name="japaneseBidPlace" player="Japanese"/>
+            <step delegate="bid" maxRunCount="1" name="britishBid" player="British"/>
+            <step delegate="placeBid" maxRunCount="1" name="britishBidPlace" player="British"/>
+            <step delegate="bid" maxRunCount="1" name="americansBid" player="USA"/>
+            <step delegate="placeBid" maxRunCount="1" name="americansBidPlace" player="USA"/>
+            <step delegate="bid" maxRunCount="1" name="frenchBid" player="French"/>
+            <step delegate="placeBid" maxRunCount="1" name="frenchBidPlace" player="French"/>
+            <step delegate="bid" maxRunCount="1" name="russiansBid" player="Russians"/>
+            <step delegate="placeBid" maxRunCount="1" name="russiansBidPlace" player="Russians"/>
+            <step delegate="bid" maxRunCount="1" name="chinaBid" player="China"/>
+            <step delegate="placeBid" maxRunCount="1" name="chinaBidPlace" player="China"/>
+            <step delegate="tech" name="germansTech" player="Germans"/>
+            <step delegate="tech_activation" name="germansTechActivation" player="Germans"/>
+            <step delegate="purchase" name="germansPurchase" player="Germans"/>
+            <step delegate="move" name="germansCombatMove" player="Germans"/>
+            <step delegate="battle" name="germansBattle" player="Germans"/>
+            <step delegate="move" display="Non Combat Move" name="germansNonCombatMove" player="Germans"/>
+            <step delegate="place" name="germansPlace" player="Germans"/>
+            <step delegate="endTurn" name="germansEndTurn" player="Germans"/>
+            <step delegate="tech" name="japaneseTech" player="Japanese"/>
+            <step delegate="tech_activation" name="japaneseTechActivation" player="Japanese"/>
+            <step delegate="purchase" name="japanesePurchase" player="Japanese"/>
+            <step delegate="move" name="japaneseCombatMove" player="Japanese"/>
+            <step delegate="battle" name="japaneseBattle" player="Japanese"/>
+            <step delegate="move" display="Non Combat Move" name="japaneseNonCombatMove" player="Japanese"/>
+            <step delegate="place" name="japanesePlace" player="Japanese"/>
+            <step delegate="endTurn" name="japaneseEndTurn" player="Japanese"/>
+            <step delegate="tech" name="britishTech" player="British"/>
+            <step delegate="tech_activation" name="britishTechActivation" player="British"/>
+            <step delegate="purchase" name="britishPurchase" player="British"/>
+            <step delegate="move" name="britishCombatMove" player="British"/>
+            <step delegate="battle" name="britishBattle" player="British"/>
+            <step delegate="move" display="Non Combat Move" name="britishNonCombatMove" player="British"/>
+            <step delegate="place" name="britishPlace" player="British"/>
+            <step delegate="endTurn" name="britishEndTurn" player="British"/>
+            <step delegate="tech" name="americansTech" player="USA"/>
+            <step delegate="tech_activation" name="americansTechActivation" player="USA"/>
+            <step delegate="purchase" name="americansPurchase" player="USA"/>
+            <step delegate="move" name="americansCombatMove" player="USA"/>
+            <step delegate="battle" name="americansBattle" player="USA"/>
+            <step delegate="move" display="Non Combat Move" name="americansNonCombatMove" player="USA"/>
+            <step delegate="place" name="americansPlace" player="USA"/>
+            <step delegate="endTurn" name="americansEndTurn" player="USA"/>
+            <step delegate="tech" name="frenchTech" player="French"/>
+            <step delegate="tech_activation" name="frenchTechActivation" player="French"/>
+            <step delegate="purchase" name="frenchPurchase" player="French"/>
+            <step delegate="move" name="frenchCombatMove" player="French"/>
+            <step delegate="battle" name="frenchBattle" player="French"/>
+            <step delegate="move" display="Non Combat Move" name="frenchNonCombatMove" player="French"/>
+            <step delegate="place" name="frenchPlace" player="French"/>
+            <step delegate="endTurn" name="frenchEndTurn" player="French"/>
+            <step delegate="tech" name="russiansTech" player="Russians"/>
+            <step delegate="tech_activation" name="russiansTechActivation" player="Russians"/>
+            <step delegate="purchase" name="russiansPurchase" player="Russians"/>
+            <step delegate="move" name="russiansCombatMove" player="Russians"/>
+            <step delegate="battle" name="russiansBattle" player="Russians"/>
+            <step delegate="move" display="Non Combat Move" name="russiansNonCombatMove" player="Russians"/>
+            <step delegate="place" name="russiansPlace" player="Russians"/>
+            <step delegate="endTurn" name="russiansEndTurn" player="Russians"/>
+            <step delegate="tech" name="chinaTech" player="China"/>
+            <step delegate="tech_activation" name="chinaTechActivation" player="China"/>
+            <step delegate="purchase" name="chinaPurchase" player="China"/>
+            <step delegate="move" name="chinaCombatMove" player="China"/>
+            <step delegate="battle" name="chinaBattle" player="China"/>
+            <step delegate="move" display="Non Combat Move" name="chinaNonCombatMove" player="China"/>
+            <step delegate="place" name="chinaPlace" player="China"/>
+            <step delegate="endTurn" name="chinaEndTurn" player="China"/>
+            <step delegate="endRound" name="endRoundStep"/>
+        </sequence>
+    </gamePlay>
+    <initialize>
+        <ownerInitialize>
+            <territoryOwner owner="Germans" territory="Germany"/>
+            <territoryOwner owner="Germans" territory="Romania"/>
+            <territoryOwner owner="Germans" territory="Italy"/>
+            <territoryOwner owner="Germans" territory="Libya"/>
+            <territoryOwner owner="Germans" territory="Itlian East Africa"/>
+            <territoryOwner owner="Japanese" territory="Japan"/>
+            <territoryOwner owner="Japanese" territory="Korea"/>
+            <territoryOwner owner="Japanese" territory="Manchuria"/>
+            <territoryOwner owner="Japanese" territory="Thailand"/>
+            <territoryOwner owner="Japanese" territory="Okinawa"/>
+            <territoryOwner owner="Japanese" territory="Marcus island"/>
+            <territoryOwner owner="Japanese" territory="Caroline Islands"/>
+            <territoryOwner owner="Japanese" territory="Marshal Islands"/>
+            <territoryOwner owner="British" territory="Great Britain"/>
+            <territoryOwner owner="British" territory="N. Ireland"/>
+            <territoryOwner owner="British" territory="Windward Islands"/>
+            <territoryOwner owner="British" territory="Eastern Canada"/>
+            <territoryOwner owner="British" territory="Central Canada"/>
+            <territoryOwner owner="British" territory="Egypt"/>
+            <territoryOwner owner="British" territory="Trans Jordan"/>
+            <territoryOwner owner="British" territory="Sudan"/>
+            <territoryOwner owner="British" territory="Kenya"/>
+            <territoryOwner owner="British" territory="Rhodesia"/>
+            <territoryOwner owner="British" territory="South Africa"/>
+            <territoryOwner owner="British" territory="Nigeria"/>
+            <territoryOwner owner="British" territory="South Georgia Island"/>
+            <territoryOwner owner="British" territory="Falkland Islands"/>
+            <territoryOwner owner="British" territory="India"/>
+            <territoryOwner owner="British" territory="Ceylon"/>
+            <territoryOwner owner="British" territory="Pakistan"/>
+            <territoryOwner owner="British" territory="Burma"/>
+            <territoryOwner owner="British" territory="Seychelles"/>
+            <territoryOwner owner="British" territory="Western Australia"/>
+            <territoryOwner owner="British" territory="Queensland"/>
+            <territoryOwner owner="British" territory="Eastern Australia"/>
+            <territoryOwner owner="British" territory="New Zealand"/>
+            <territoryOwner owner="British" territory="New Hebrides"/>
+            <territoryOwner owner="British" territory="Solomon Islands"/>
+            <territoryOwner owner="British" territory="Malaya"/>
+            <territoryOwner owner="British" territory="Cyprus"/>
+            <territoryOwner owner="British" territory="Malta"/>
+            <territoryOwner owner="British" territory="Gibralta"/>
+            <territoryOwner owner="USA" territory="Eastern United States"/>
+            <territoryOwner owner="USA" territory="Western United States"/>
+            <territoryOwner owner="USA" territory="American Samoa"/>
+            <territoryOwner owner="USA" territory="Hawaii"/>
+            <territoryOwner owner="USA" territory="Wake Island"/>
+            <territoryOwner owner="USA" territory="Midway Island"/>
+            <territoryOwner owner="USA" territory="Christmas Islands"/>
+            <territoryOwner owner="USA" territory="Alaska"/>
+            <territoryOwner owner="British" territory="Western Canada"/>
+            <territoryOwner owner="French" territory="France"/>
+            <territoryOwner owner="French" territory="Syria"/>
+            <territoryOwner owner="French" territory="Algeria"/>
+            <territoryOwner owner="French" territory="Morocco"/>
+            <territoryOwner owner="French" territory="French West Africa"/>
+            <territoryOwner owner="French" territory="French Equitorial Africa"/>
+            <territoryOwner owner="French" territory="Beligian Congo"/>
+            <territoryOwner owner="French" territory="French Indochina"/>
+            <territoryOwner owner="French" territory="East Indies"/>
+            <territoryOwner owner="French" territory="Java"/>
+            <territoryOwner owner="French" territory="Borneo-celebes"/>
+            <territoryOwner owner="French" territory="New Guinea"/>
+            <territoryOwner owner="French" territory="Fiji Islands"/>
+            <territoryOwner owner="French" territory="Society Islands"/>
+            <territoryOwner owner="Russians" territory="Ukraine"/>
+            <territoryOwner owner="Russians" territory="White Russia"/>
+            <territoryOwner owner="Russians" territory="Orel"/>
+            <territoryOwner owner="Russians" territory="Georiga"/>
+            <territoryOwner owner="Russians" territory="Karelia"/>
+            <territoryOwner owner="Russians" territory="Komi"/>
+            <territoryOwner owner="Russians" territory="Russia"/>
+            <territoryOwner owner="Russians" territory="Turkmen"/>
+            <territoryOwner owner="Russians" territory="Uzbek"/>
+            <territoryOwner owner="Russians" territory="Kazak"/>
+            <territoryOwner owner="Russians" territory="Soviet Far East"/>
+            <territoryOwner owner="Russians" territory="Kamchatka"/>
+            <territoryOwner owner="Russians" territory="Buryat"/>
+            <territoryOwner owner="Russians" territory="Yakut"/>
+            <territoryOwner owner="Russians" territory="Ural"/>
+            <territoryOwner owner="Germans" territory="Finland"/>
+            <territoryOwner owner="China" territory="Sinkiang"/>
+            <territoryOwner owner="China" territory="Tsinghai"/>
+            <territoryOwner owner="China" territory="Shensi"/>
+            <territoryOwner owner="China" territory="Kwangsi"/>
+            <territoryOwner owner="China" territory="Hopeh"/>
+            <territoryOwner owner="China" territory="Kwangtung"/>
+            <territoryOwner owner="USA" territory="The Philippines"/>
+            <territoryOwner owner="USA" territory="Greenland"/>
+            <territoryOwner owner="French" territory="Madagascar"/>
+            <territoryOwner owner="French" territory="Mauritius Islands"/>
+            <territoryOwner owner="USA" territory="Panama"/>
+        </ownerInitialize>
+        <unitInitialize/>
+        <resourceInitialize>
+            <resourceGiven player="Germans" quantity="0" resource="PUs"/>
+            <resourceGiven player="Japanese" quantity="0" resource="PUs"/>
+            <resourceGiven player="British" quantity="0" resource="PUs"/>
+            <resourceGiven player="USA" quantity="0" resource="PUs"/>
+            <resourceGiven player="French" quantity="0" resource="PUs"/>
+            <resourceGiven player="Russians" quantity="0" resource="PUs"/>
+            <resourceGiven player="China" quantity="0" resource="PUs"/>
+        </resourceInitialize>
+        <relationshipInitialize>
+            <relationship player1="Germans" player2="Japanese" roundValue="1" type="Allied"/>
+            <relationship player1="USA" player2="British" roundValue="1" type="Allied"/>
+            <relationship player1="French" player2="USA" roundValue="1" type="Allied"/>
+            <relationship player1="French" player2="British" roundValue="1" type="Allied"/>
+            <relationship player1="British" player2="Russians" roundValue="1" type="Allied"/>
+            <relationship player1="USA" player2="Russians" roundValue="1" type="Allied"/>
+            <relationship player1="French" player2="Russians" roundValue="1" type="Allied"/>
+            <relationship player1="China" player2="French" roundValue="1" type="Allied"/>
+            <relationship player1="China" player2="USA" roundValue="1" type="Allied"/>
+            <relationship player1="China" player2="British" roundValue="1" type="Allied"/>
+            <relationship player1="China" player2="Russians" roundValue="1" type="Allied"/>
+            <relationship player1="Russians" player2="Japanese" roundValue="1" type="Neutral"/>
+            <relationship player1="China" player2="Germans" roundValue="1" type="Neutral"/>
+        </relationshipInitialize>
+    </initialize>
+    <map>
+        <territory name="Greenland"/>
+        <territory name="Iceland"/>
+        <territory name="Norway"/>
+        <territory name="Finland"/>
+        <territory name="Karelia"/>
+        <territory name="Komi"/>
+        <territory name="Ural"/>
+        <territory name="Yakut"/>
+        <territory name="Kamchatka"/>
+        <territory name="Eire"/>
+        <territory name="N. Ireland"/>
+        <territory name="Great Britain"/>
+        <territory name="Sweden"/>
+        <territory name="Poland"/>
+        <territory name="White Russia"/>
+        <territory name="Orel"/>
+        <territory name="Russia"/>
+        <territory name="Soviet Far East"/>
+        <territory name="Alaska"/>
+        <territory name="Western Canada"/>
+        <territory name="Central Canada"/>
+        <territory name="Eastern Canada"/>
+        <territory name="France"/>
+        <territory name="Germany"/>
+        <territory name="Ukraine"/>
+        <territory name="Georiga"/>
+        <territory name="Uzbek"/>
+        <territory name="Kazak"/>
+        <territory name="Mongolia"/>
+        <territory name="Buryat"/>
+        <territory name="Manchuria"/>
+        <territory name="Portugal"/>
+        <territory name="Spain"/>
+        <territory name="Switzerland"/>
+        <territory name="Italy"/>
+        <territory name="Balkans"/>
+        <territory name="Romania"/>
+        <territory name="Turkey"/>
+        <territory name="Turkmen"/>
+        <territory name="Tsinghai"/>
+        <territory name="Shensi"/>
+        <territory name="Hopeh"/>
+        <territory name="Korea"/>
+        <territory name="Japan"/>
+        <territory name="Midway Island"/>
+        <territory name="Western United States"/>
+        <territory name="Eastern United States"/>
+        <territory name="Azores"/>
+        <territory name="Gibralta"/>
+        <territory name="Morocco"/>
+        <territory name="Algeria"/>
+        <territory name="Cyprus"/>
+        <territory name="Trans Jordan"/>
+        <territory name="Syria"/>
+        <territory name="Iraq"/>
+        <territory name="Persia"/>
+        <territory name="Pakistan"/>
+        <territory name="Afghanistan"/>
+        <territory name="Tibet"/>
+        <territory name="Sinkiang"/>
+        <territory name="Kwangsi"/>
+        <territory name="Kwangtung"/>
+        <territory name="Marcus island"/>
+        <territory name="Central America"/>
+        <territory name="West Indies"/>
+        <territory name="Libya"/>
+        <territory name="Egypt"/>
+        <territory name="Saudi Arabia"/>
+        <territory name="India"/>
+        <territory name="Burma"/>
+        <territory name="Thailand"/>
+        <territory name="French Indochina"/>
+        <territory name="The Philippines"/>
+        <territory name="Okinawa"/>
+        <territory name="Wake Island"/>
+        <territory name="Hawaii"/>
+        <territory name="Mexico"/>
+        <territory name="Colombia"/>
+        <territory name="Panama"/>
+        <territory name="Venezuela"/>
+        <territory name="Rio de Oro"/>
+        <territory name="French West Africa"/>
+        <territory name="Nigeria"/>
+        <territory name="French Equitorial Africa"/>
+        <territory name="Sudan"/>
+        <territory name="Itlian East Africa"/>
+        <territory name="Ceylon"/>
+        <territory name="Malaya"/>
+        <territory name="Borneo-celebes"/>
+        <territory name="Christmas Islands"/>
+        <territory name="Peru"/>
+        <territory name="Brazil"/>
+        <territory name="Beligian Congo"/>
+        <territory name="Kenya"/>
+        <territory name="Maledives"/>
+        <territory name="East Indies"/>
+        <territory name="Java"/>
+        <territory name="New Guinea"/>
+        <territory name="American Samoa"/>
+        <territory name="Society Islands"/>
+        <territory name="Argentia"/>
+        <territory name="Angola"/>
+        <territory name="Rhodesia"/>
+        <territory name="Queensland"/>
+        <territory name="New Hebrides"/>
+        <territory name="Fiji Islands"/>
+        <territory name="Chile"/>
+        <territory name="South Africa"/>
+        <territory name="Mozambique"/>
+        <territory name="Madagascar"/>
+        <territory name="Seychelles"/>
+        <territory name="Western Australia"/>
+        <territory name="Eastern Australia"/>
+        <territory name="Falkland Islands"/>
+        <territory name="South Georgia Island"/>
+        <territory name="Mauritius Islands"/>
+        <territory name="New Zealand"/>
+        <territory name="SZ 1" water="true"/>
+        <territory name="SZ 2" water="true"/>
+        <territory name="SZ 3" water="true"/>
+        <territory name="SZ 4" water="true"/>
+        <territory name="SZ 5" water="true"/>
+        <territory name="SZ 6" water="true"/>
+        <territory name="SZ 7" water="true"/>
+        <territory name="SZ 8" water="true"/>
+        <territory name="SZ 9" water="true"/>
+        <territory name="SZ 10" water="true"/>
+        <territory name="SZ 11" water="true"/>
+        <territory name="SZ 12" water="true"/>
+        <territory name="SZ 13" water="true"/>
+        <territory name="SZ 14" water="true"/>
+        <territory name="SZ 15" water="true"/>
+        <territory name="SZ 16" water="true"/>
+        <territory name="SZ 17" water="true"/>
+        <territory name="SZ 18" water="true"/>
+        <territory name="SZ 19" water="true"/>
+        <territory name="SZ 20" water="true"/>
+        <territory name="SZ 21" water="true"/>
+        <territory name="SZ 22" water="true"/>
+        <territory name="SZ 23" water="true"/>
+        <territory name="SZ 24" water="true"/>
+        <territory name="SZ 25" water="true"/>
+        <territory name="SZ 26" water="true"/>
+        <territory name="SZ 27" water="true"/>
+        <territory name="SZ 28" water="true"/>
+        <territory name="SZ 29" water="true"/>
+        <territory name="SZ 30" water="true"/>
+        <territory name="SZ 31" water="true"/>
+        <territory name="SZ 32" water="true"/>
+        <territory name="SZ 33" water="true"/>
+        <territory name="SZ 34" water="true"/>
+        <territory name="SZ 35" water="true"/>
+        <territory name="SZ 36" water="true"/>
+        <territory name="SZ 37" water="true"/>
+        <territory name="SZ 38" water="true"/>
+        <territory name="SZ 39" water="true"/>
+        <territory name="SZ 40" water="true"/>
+        <territory name="SZ 41" water="true"/>
+        <territory name="SZ 42" water="true"/>
+        <territory name="SZ 43" water="true"/>
+        <territory name="SZ 44" water="true"/>
+        <territory name="SZ 45" water="true"/>
+        <territory name="SZ 46" water="true"/>
+        <territory name="SZ 47" water="true"/>
+        <territory name="SZ 48" water="true"/>
+        <territory name="SZ 49" water="true"/>
+        <territory name="SZ 50" water="true"/>
+        <territory name="SZ 51" water="true"/>
+        <territory name="SZ 52" water="true"/>
+        <territory name="SZ 53" water="true"/>
+        <territory name="SZ 54" water="true"/>
+        <territory name="SZ 55" water="true"/>
+        <territory name="SZ 56" water="true"/>
+        <territory name="SZ 57" water="true"/>
+        <territory name="SZ 58" water="true"/>
+        <territory name="SZ 59" water="true"/>
+        <territory name="SZ 60" water="true"/>
+        <territory name="SZ 61" water="true"/>
+        <territory name="SZ 62" water="true"/>
+        <territory name="SZ 63" water="true"/>
+        <territory name="SZ 64" water="true"/>
+        <territory name="SZ 65" water="true"/>
+        <territory name="SZ 66" water="true"/>
+        <territory name="SZ 67" water="true"/>
+        <territory name="SZ 68" water="true"/>
+        <territory name="SZ 69" water="true"/>
+        <territory name="SZ 70" water="true"/>
+        <territory name="SZ 71" water="true"/>
+        <territory name="SZ 72" water="true"/>
+        <territory name="SZ 73" water="true"/>
+        <territory name="SZ 74" water="true"/>
+        <territory name="SZ 75" water="true"/>
+        <territory name="SZ 76" water="true"/>
+        <territory name="SZ 77" water="true"/>
+        <territory name="SZ 78" water="true"/>
+        <territory name="SZ 79" water="true"/>
+        <territory name="SZ 80" water="true"/>
+        <territory name="SZ 81" water="true"/>
+        <territory name="SZ 82" water="true"/>
+        <territory name="SZ 83" water="true"/>
+        <territory name="SZ 84" water="true"/>
+        <territory name="SZ 85" water="true"/>
+        <territory name="SZ 86" water="true"/>
+        <territory name="SZ 87" water="true"/>
+        <territory name="Malta"/>
+        <territory name="Windward Islands"/>
+        <territory name="Cap Verde Islands"/>
+        <territory name="Solomon Islands"/>
+        <territory name="Marshal Islands"/>
+        <territory name="Caroline Islands"/>
+        <connection t1="Finland" t2="Norway"/>
+        <connection t1="Karelia" t2="Finland"/>
+        <connection t1="Karelia" t2="Norway"/>
+        <connection t1="Komi" t2="Karelia"/>
+        <connection t1="Yakut" t2="Ural"/>
+        <connection t1="N. Ireland" t2="Eire"/>
+        <connection t1="Sweden" t2="Finland"/>
+        <connection t1="Sweden" t2="Norway"/>
+        <connection t1="Poland" t2="Karelia"/>
+        <connection t1="White Russia" t2="Karelia"/>
+        <connection t1="White Russia" t2="Poland"/>
+        <connection t1="Orel" t2="Komi"/>
+        <connection t1="Orel" t2="Karelia"/>
+        <connection t1="Orel" t2="White Russia"/>
+        <connection t1="Russia" t2="Komi"/>
+        <connection t1="Russia" t2="Ural"/>
+        <connection t1="Russia" t2="Orel"/>
+        <connection t1="Soviet Far East" t2="Yakut"/>
+        <connection t1="Soviet Far East" t2="Kamchatka"/>
+        <connection t1="Western Canada" t2="Alaska"/>
+        <connection t1="Eastern Canada" t2="Central Canada"/>
+        <connection t1="Germany" t2="Poland"/>
+        <connection t1="Germany" t2="France"/>
+        <connection t1="Ukraine" t2="White Russia"/>
+        <connection t1="Ukraine" t2="Orel"/>
+        <connection t1="Ukraine" t2="Poland"/>
+        <connection t1="Georiga" t2="Russia"/>
+        <connection t1="Georiga" t2="Orel"/>
+        <connection t1="Georiga" t2="Ukraine"/>
+        <connection t1="Uzbek" t2="Russia"/>
+        <connection t1="Kazak" t2="Ural"/>
+        <connection t1="Kazak" t2="Russia"/>
+        <connection t1="Kazak" t2="Uzbek"/>
+        <connection t1="Mongolia" t2="Kazak"/>
+        <connection t1="Buryat" t2="Yakut"/>
+        <connection t1="Buryat" t2="Ural"/>
+        <connection t1="Buryat" t2="Soviet Far East"/>
+        <connection t1="Buryat" t2="Kazak"/>
+        <connection t1="Buryat" t2="Mongolia"/>
+        <connection t1="Manchuria" t2="Soviet Far East"/>
+        <connection t1="Manchuria" t2="Buryat"/>
+        <connection t1="Manchuria" t2="Mongolia"/>
+        <connection t1="Spain" t2="France"/>
+        <connection t1="Spain" t2="Portugal"/>
+        <connection t1="Switzerland" t2="Germany"/>
+        <connection t1="Switzerland" t2="France"/>
+        <connection t1="Italy" t2="Germany"/>
+        <connection t1="Italy" t2="France"/>
+        <connection t1="Italy" t2="Switzerland"/>
+        <connection t1="Balkans" t2="Germany"/>
+        <connection t1="Balkans" t2="Italy"/>
+        <connection t1="Romania" t2="Poland"/>
+        <connection t1="Romania" t2="Germany"/>
+        <connection t1="Romania" t2="Ukraine"/>
+        <connection t1="Romania" t2="Balkans"/>
+        <connection t1="Turkey" t2="Georiga"/>
+        <connection t1="Turkmen" t2="Russia"/>
+        <connection t1="Turkmen" t2="Uzbek"/>
+        <connection t1="Tsinghai" t2="Kazak"/>
+        <connection t1="Tsinghai" t2="Uzbek"/>
+        <connection t1="Tsinghai" t2="Mongolia"/>
+        <connection t1="Tsinghai" t2="Turkmen"/>
+        <connection t1="Shensi" t2="Mongolia"/>
+        <connection t1="Shensi" t2="Manchuria"/>
+        <connection t1="Shensi" t2="Tsinghai"/>
+        <connection t1="Hopeh" t2="Manchuria"/>
+        <connection t1="Hopeh" t2="Shensi"/>
+        <connection t1="Korea" t2="Manchuria"/>
+        <connection t1="Western United States" t2="Western Canada"/>
+        <connection t1="Eastern United States" t2="Eastern Canada"/>
+        <connection t1="Gibralta" t2="Spain"/>
+        <connection t1="Algeria" t2="Morocco"/>
+        <connection t1="Syria" t2="Turkey"/>
+        <connection t1="Syria" t2="Trans Jordan"/>
+        <connection t1="Iraq" t2="Turkey"/>
+        <connection t1="Iraq" t2="Syria"/>
+        <connection t1="Iraq" t2="Trans Jordan"/>
+        <connection t1="Persia" t2="Georiga"/>
+        <connection t1="Persia" t2="Turkmen"/>
+        <connection t1="Persia" t2="Turkey"/>
+        <connection t1="Persia" t2="Iraq"/>
+        <connection t1="Pakistan" t2="Persia"/>
+        <connection t1="Afghanistan" t2="Turkmen"/>
+        <connection t1="Afghanistan" t2="Persia"/>
+        <connection t1="Afghanistan" t2="Pakistan"/>
+        <connection t1="Sinkiang" t2="Turkmen"/>
+        <connection t1="Sinkiang" t2="Tsinghai"/>
+        <connection t1="Sinkiang" t2="Afghanistan"/>
+        <connection t1="Sinkiang" t2="Tibet"/>
+        <connection t1="Kwangsi" t2="Tsinghai"/>
+        <connection t1="Kwangsi" t2="Shensi"/>
+        <connection t1="Kwangsi" t2="Hopeh"/>
+        <connection t1="Kwangsi" t2="Sinkiang"/>
+        <connection t1="Kwangtung" t2="Hopeh"/>
+        <connection t1="Kwangtung" t2="Kwangsi"/>
+        <connection t1="Libya" t2="Algeria"/>
+        <connection t1="Egypt" t2="Libya"/>
+        <connection t1="Saudi Arabia" t2="Iraq"/>
+        <connection t1="Saudi Arabia" t2="Trans Jordan"/>
+        <connection t1="India" t2="Afghanistan"/>
+        <connection t1="India" t2="Sinkiang"/>
+        <connection t1="India" t2="Tibet"/>
+        <connection t1="India" t2="Pakistan"/>
+        <connection t1="Burma" t2="Sinkiang"/>
+        <connection t1="Burma" t2="Kwangsi"/>
+        <connection t1="Burma" t2="Tibet"/>
+        <connection t1="Burma" t2="India"/>
+        <connection t1="Thailand" t2="Burma"/>
+        <connection t1="French Indochina" t2="Kwangsi"/>
+        <connection t1="French Indochina" t2="Kwangtung"/>
+        <connection t1="French Indochina" t2="Burma"/>
+        <connection t1="French Indochina" t2="Thailand"/>
+        <connection t1="Mexico" t2="Western United States"/>
+        <connection t1="Panama" t2="Central America"/>
+        <connection t1="Panama" t2="Colombia"/>
+        <connection t1="Venezuela" t2="Colombia"/>
+        <connection t1="French West Africa" t2="Morocco"/>
+        <connection t1="French West Africa" t2="Algeria"/>
+        <connection t1="French West Africa" t2="Rio de Oro"/>
+        <connection t1="Nigeria" t2="French West Africa"/>
+        <connection t1="French Equitorial Africa" t2="Algeria"/>
+        <connection t1="French Equitorial Africa" t2="Libya"/>
+        <connection t1="French Equitorial Africa" t2="French West Africa"/>
+        <connection t1="French Equitorial Africa" t2="Nigeria"/>
+        <connection t1="Sudan" t2="Libya"/>
+        <connection t1="Sudan" t2="Egypt"/>
+        <connection t1="Sudan" t2="French Equitorial Africa"/>
+        <connection t1="Itlian East Africa" t2="Sudan"/>
+        <connection t1="Malaya" t2="Thailand"/>
+        <connection t1="Peru" t2="Colombia"/>
+        <connection t1="Brazil" t2="Venezuela"/>
+        <connection t1="Brazil" t2="Colombia"/>
+        <connection t1="Brazil" t2="Peru"/>
+        <connection t1="Beligian Congo" t2="Sudan"/>
+        <connection t1="Beligian Congo" t2="French Equitorial Africa"/>
+        <connection t1="Kenya" t2="Sudan"/>
+        <connection t1="Kenya" t2="Itlian East Africa"/>
+        <connection t1="Kenya" t2="Beligian Congo"/>
+        <connection t1="Argentia" t2="Brazil"/>
+        <connection t1="Argentia" t2="Peru"/>
+        <connection t1="Angola" t2="Beligian Congo"/>
+        <connection t1="Rhodesia" t2="Beligian Congo"/>
+        <connection t1="Rhodesia" t2="Kenya"/>
+        <connection t1="Rhodesia" t2="Angola"/>
+        <connection t1="Chile" t2="Peru"/>
+        <connection t1="Chile" t2="Argentia"/>
+        <connection t1="South Africa" t2="Rhodesia"/>
+        <connection t1="South Africa" t2="Angola"/>
+        <connection t1="Mozambique" t2="Kenya"/>
+        <connection t1="Mozambique" t2="Rhodesia"/>
+        <connection t1="Mozambique" t2="South Africa"/>
+        <connection t1="Western Australia" t2="Queensland"/>
+        <connection t1="Eastern Australia" t2="Queensland"/>
+        <connection t1="Eastern Australia" t2="Western Australia"/>
+        <connection t1="SZ 1" t2="Central Canada"/>
+        <connection t1="SZ 2" t2="Greenland"/>
+        <connection t1="SZ 3" t2="Iceland"/>
+        <connection t1="SZ 3" t2="SZ 2"/>
+        <connection t1="SZ 4" t2="Komi"/>
+        <connection t1="SZ 4" t2="SZ 3"/>
+        <connection t1="SZ 4" t2="Karelia"/>
+        <connection t1="SZ 4" t2="Norway"/>
+        <connection t1="SZ 5" t2="Western Canada"/>
+        <connection t1="SZ 6" t2="SZ 2"/>
+        <connection t1="SZ 6" t2="Central Canada"/>
+        <connection t1="SZ 6" t2="Eastern Canada"/>
+        <connection t1="SZ 7" t2="SZ 4"/>
+        <connection t1="SZ 7" t2="SZ 3"/>
+        <connection t1="SZ 7" t2="SZ 2"/>
+        <connection t1="SZ 7" t2="N. Ireland"/>
+        <connection t1="SZ 7" t2="Eire"/>
+        <connection t1="SZ 7" t2="France"/>
+        <connection t1="SZ 8" t2="SZ 4"/>
+        <connection t1="SZ 8" t2="Norway"/>
+        <connection t1="SZ 8" t2="SZ 7"/>
+        <connection t1="SZ 8" t2="Great Britain"/>
+        <connection t1="SZ 8" t2="France"/>
+        <connection t1="SZ 9" t2="Finland"/>
+        <connection t1="SZ 9" t2="Karelia"/>
+        <connection t1="SZ 9" t2="Norway"/>
+        <connection t1="SZ 9" t2="Sweden"/>
+        <connection t1="SZ 9" t2="SZ 8"/>
+        <connection t1="SZ 9" t2="Poland"/>
+        <connection t1="SZ 9" t2="Germany"/>
+        <connection t1="SZ 9" t2="France"/>
+        <connection t1="SZ 10" t2="Kamchatka"/>
+        <connection t1="SZ 10" t2="Soviet Far East"/>
+        <connection t1="SZ 10" t2="Manchuria"/>
+        <connection t1="SZ 11" t2="Alaska"/>
+        <connection t1="SZ 11" t2="SZ 10"/>
+        <connection t1="SZ 11" t2="Western Canada"/>
+        <connection t1="SZ 12" t2="SZ 11"/>
+        <connection t1="SZ 12" t2="Alaska"/>
+        <connection t1="SZ 12" t2="Western Canada"/>
+        <connection t1="SZ 13" t2="Western Canada"/>
+        <connection t1="SZ 14" t2="Central Canada"/>
+        <connection t1="SZ 14" t2="Eastern United States"/>
+        <connection t1="SZ 15" t2="Eastern Canada"/>
+        <connection t1="SZ 16" t2="SZ 2"/>
+        <connection t1="SZ 16" t2="SZ 6"/>
+        <connection t1="SZ 16" t2="SZ 7"/>
+        <connection t1="SZ 16" t2="Eastern Canada"/>
+        <connection t1="SZ 16" t2="Eastern United States"/>
+        <connection t1="SZ 17" t2="SZ 7"/>
+        <connection t1="SZ 17" t2="SZ 16"/>
+        <connection t1="SZ 18" t2="SZ 7"/>
+        <connection t1="SZ 18" t2="France"/>
+        <connection t1="SZ 18" t2="SZ 17"/>
+        <connection t1="SZ 18" t2="Spain"/>
+        <connection t1="SZ 18" t2="Portugal"/>
+        <connection t1="SZ 19" t2="Ukraine"/>
+        <connection t1="SZ 19" t2="Georiga"/>
+        <connection t1="SZ 19" t2="Romania"/>
+        <connection t1="SZ 19" t2="Balkans"/>
+        <connection t1="SZ 19" t2="Turkey"/>
+        <connection t1="SZ 20" t2="Russia"/>
+        <connection t1="SZ 20" t2="Georiga"/>
+        <connection t1="SZ 20" t2="Turkmen"/>
+        <connection t1="SZ 20" t2="Persia"/>
+        <connection t1="SZ 21" t2="Turkmen"/>
+        <connection t1="SZ 22" t2="Turkmen"/>
+        <connection t1="SZ 23" t2="Eastern Canada"/>
+        <connection t1="SZ 23" t2="SZ 16"/>
+        <connection t1="SZ 23" t2="Eastern United States"/>
+        <connection t1="SZ 24" t2="SZ 16"/>
+        <connection t1="SZ 24" t2="SZ 17"/>
+        <connection t1="SZ 24" t2="SZ 23"/>
+        <connection t1="SZ 25" t2="SZ 18"/>
+        <connection t1="SZ 25" t2="SZ 17"/>
+        <connection t1="SZ 25" t2="Spain"/>
+        <connection t1="SZ 25" t2="Portugal"/>
+        <connection t1="SZ 25" t2="Azores"/>
+        <connection t1="SZ 25" t2="Gibralta"/>
+        <connection t1="SZ 25" t2="SZ 24"/>
+        <connection t1="SZ 25" t2="Morocco"/>
+        <connection t1="SZ 26" t2="France"/>
+        <connection t1="SZ 26" t2="Italy"/>
+        <connection t1="SZ 26" t2="Spain"/>
+        <connection t1="SZ 26" t2="SZ 25"/>
+        <connection t1="SZ 26" t2="Algeria"/>
+        <connection t1="SZ 26" t2="Libya"/>
+        <connection t1="SZ 27" t2="SZ 19"/>
+        <connection t1="SZ 27" t2="Balkans"/>
+        <connection t1="SZ 27" t2="Italy"/>
+        <connection t1="SZ 27" t2="SZ 26"/>
+        <connection t1="SZ 28" t2="SZ 27"/>
+        <connection t1="SZ 28" t2="SZ 26"/>
+        <connection t1="SZ 28" t2="Libya"/>
+        <connection t1="SZ 28" t2="Egypt"/>
+        <connection t1="SZ 29" t2="SZ 19"/>
+        <connection t1="SZ 29" t2="Turkey"/>
+        <connection t1="SZ 29" t2="SZ 27"/>
+        <connection t1="SZ 29" t2="Syria"/>
+        <connection t1="SZ 29" t2="Cyprus"/>
+        <connection t1="SZ 29" t2="SZ 28"/>
+        <connection t1="SZ 29" t2="Trans Jordan"/>
+        <connection t1="SZ 29" t2="Egypt"/>
+        <connection t1="SZ 30" t2="Hopeh"/>
+        <connection t1="SZ 30" t2="Kwangtung"/>
+        <connection t1="SZ 31" t2="SZ 10"/>
+        <connection t1="SZ 31" t2="Manchuria"/>
+        <connection t1="SZ 31" t2="Japan"/>
+        <connection t1="SZ 31" t2="Korea"/>
+        <connection t1="SZ 31" t2="Hopeh"/>
+        <connection t1="SZ 31" t2="SZ 30"/>
+        <connection t1="SZ 32" t2="SZ 11"/>
+        <connection t1="SZ 32" t2="SZ 10"/>
+        <connection t1="SZ 32" t2="SZ 31"/>
+        <connection t1="SZ 32" t2="Marcus island"/>
+        <connection t1="SZ 33" t2="SZ 11"/>
+        <connection t1="SZ 33" t2="SZ 12"/>
+        <connection t1="SZ 33" t2="SZ 32"/>
+        <connection t1="SZ 33" t2="Midway Island"/>
+        <connection t1="SZ 34" t2="Western Canada"/>
+        <connection t1="SZ 34" t2="SZ 12"/>
+        <connection t1="SZ 34" t2="SZ 33"/>
+        <connection t1="SZ 34" t2="Western United States"/>
+        <connection t1="SZ 34" t2="Mexico"/>
+        <connection t1="SZ 35" t2="SZ 23"/>
+        <connection t1="SZ 35" t2="West Indies"/>
+        <connection t1="SZ 35" t2="Central America"/>
+        <connection t1="SZ 35" t2="Panama"/>
+        <connection t1="SZ 35" t2="Venezuela"/>
+        <connection t1="SZ 35" t2="Colombia"/>
+        <connection t1="SZ 36" t2="SZ 24"/>
+        <connection t1="SZ 36" t2="SZ 23"/>
+        <connection t1="SZ 36" t2="SZ 35"/>
+        <connection t1="SZ 37" t2="SZ 24"/>
+        <connection t1="SZ 37" t2="SZ 25"/>
+        <connection t1="SZ 37" t2="Morocco"/>
+        <connection t1="SZ 37" t2="SZ 36"/>
+        <connection t1="SZ 37" t2="Rio de Oro"/>
+        <connection t1="SZ 37" t2="French West Africa"/>
+        <connection t1="SZ 38" t2="SZ 29"/>
+        <connection t1="SZ 38" t2="Trans Jordan"/>
+        <connection t1="SZ 38" t2="Egypt"/>
+        <connection t1="SZ 38" t2="Saudi Arabia"/>
+        <connection t1="SZ 38" t2="Sudan"/>
+        <connection t1="SZ 38" t2="Itlian East Africa"/>
+        <connection t1="SZ 39" t2="SZ 31"/>
+        <connection t1="SZ 39" t2="SZ 30"/>
+        <connection t1="SZ 39" t2="The Philippines"/>
+        <connection t1="SZ 40" t2="SZ 31"/>
+        <connection t1="SZ 40" t2="Okinawa"/>
+        <connection t1="SZ 40" t2="SZ 39"/>
+        <connection t1="SZ 41" t2="SZ 32"/>
+        <connection t1="SZ 41" t2="SZ 31"/>
+        <connection t1="SZ 41" t2="Wake Island"/>
+        <connection t1="SZ 41" t2="SZ 40"/>
+        <connection t1="SZ 42" t2="SZ 32"/>
+        <connection t1="SZ 42" t2="SZ 33"/>
+        <connection t1="SZ 42" t2="SZ 34"/>
+        <connection t1="SZ 42" t2="SZ 41"/>
+        <connection t1="SZ 42" t2="Hawaii"/>
+        <connection t1="SZ 43" t2="Western United States"/>
+        <connection t1="SZ 43" t2="Mexico"/>
+        <connection t1="SZ 44" t2="SZ 37"/>
+        <connection t1="SZ 44" t2="SZ 36"/>
+        <connection t1="SZ 44" t2="SZ 35"/>
+        <connection t1="SZ 44" t2="Venezuela"/>
+        <connection t1="SZ 44" t2="Brazil"/>
+        <connection t1="SZ 45" t2="SZ 37"/>
+        <connection t1="SZ 45" t2="Rio de Oro"/>
+        <connection t1="SZ 45" t2="French West Africa"/>
+        <connection t1="SZ 45" t2="SZ 44"/>
+        <connection t1="SZ 46" t2="Persia"/>
+        <connection t1="SZ 46" t2="Iraq"/>
+        <connection t1="SZ 46" t2="Pakistan"/>
+        <connection t1="SZ 46" t2="Saudi Arabia"/>
+        <connection t1="SZ 46" t2="SZ 38"/>
+        <connection t1="SZ 46" t2="Itlian East Africa"/>
+        <connection t1="SZ 47" t2="Pakistan"/>
+        <connection t1="SZ 47" t2="Burma"/>
+        <connection t1="SZ 47" t2="India"/>
+        <connection t1="SZ 47" t2="SZ 46"/>
+        <connection t1="SZ 47" t2="Ceylon"/>
+        <connection t1="SZ 48" t2="SZ 39"/>
+        <connection t1="SZ 48" t2="Borneo-celebes"/>
+        <connection t1="SZ 49" t2="Kwangtung"/>
+        <connection t1="SZ 49" t2="SZ 30"/>
+        <connection t1="SZ 49" t2="Burma"/>
+        <connection t1="SZ 49" t2="French Indochina"/>
+        <connection t1="SZ 49" t2="SZ 39"/>
+        <connection t1="SZ 49" t2="Thailand"/>
+        <connection t1="SZ 49" t2="SZ 47"/>
+        <connection t1="SZ 49" t2="Malaya"/>
+        <connection t1="SZ 49" t2="SZ 48"/>
+        <connection t1="SZ 50" t2="SZ 40"/>
+        <connection t1="SZ 50" t2="SZ 41"/>
+        <connection t1="SZ 50" t2="SZ 39"/>
+        <connection t1="SZ 50" t2="SZ 48"/>
+        <connection t1="SZ 51" t2="SZ 41"/>
+        <connection t1="SZ 51" t2="SZ 42"/>
+        <connection t1="SZ 51" t2="SZ 50"/>
+        <connection t1="SZ 52" t2="SZ 42"/>
+        <connection t1="SZ 52" t2="SZ 51"/>
+        <connection t1="SZ 52" t2="Fiji Islands"/>
+        <connection t1="SZ 53" t2="SZ 42"/>
+        <connection t1="SZ 53" t2="SZ 52"/>
+        <connection t1="SZ 53" t2="American Samoa"/>
+        <connection t1="SZ 54" t2="SZ 34"/>
+        <connection t1="SZ 54" t2="Mexico"/>
+        <connection t1="SZ 54" t2="SZ 42"/>
+        <connection t1="SZ 54" t2="Christmas Islands"/>
+        <connection t1="SZ 54" t2="SZ 53"/>
+        <connection t1="SZ 55" t2="SZ 44"/>
+        <connection t1="SZ 55" t2="SZ 45"/>
+        <connection t1="SZ 55" t2="Brazil"/>
+        <connection t1="SZ 55" t2="Argentia"/>
+        <connection t1="SZ 56" t2="French West Africa"/>
+        <connection t1="SZ 56" t2="French Equitorial Africa"/>
+        <connection t1="SZ 56" t2="Nigeria"/>
+        <connection t1="SZ 56" t2="SZ 45"/>
+        <connection t1="SZ 56" t2="Beligian Congo"/>
+        <connection t1="SZ 56" t2="SZ 55"/>
+        <connection t1="SZ 57" t2="Kenya"/>
+        <connection t1="SZ 58" t2="Kenya"/>
+        <connection t1="SZ 58" t2="Rhodesia"/>
+        <connection t1="SZ 58" t2="Mozambique"/>
+        <connection t1="SZ 59" t2="Kenya"/>
+        <connection t1="SZ 60" t2="SZ 47"/>
+        <connection t1="SZ 60" t2="Maledives"/>
+        <connection t1="SZ 61" t2="SZ 49"/>
+        <connection t1="SZ 61" t2="SZ 47"/>
+        <connection t1="SZ 61" t2="SZ 48"/>
+        <connection t1="SZ 61" t2="East Indies"/>
+        <connection t1="SZ 61" t2="SZ 60"/>
+        <connection t1="SZ 61" t2="Java"/>
+        <connection t1="SZ 62" t2="SZ 50"/>
+        <connection t1="SZ 62" t2="SZ 48"/>
+        <connection t1="SZ 62" t2="New Guinea"/>
+        <connection t1="SZ 63" t2="SZ 50"/>
+        <connection t1="SZ 63" t2="SZ 51"/>
+        <connection t1="SZ 63" t2="SZ 52"/>
+        <connection t1="SZ 63" t2="SZ 62"/>
+        <connection t1="SZ 64" t2="SZ 54"/>
+        <connection t1="SZ 64" t2="SZ 53"/>
+        <connection t1="SZ 64" t2="Society Islands"/>
+        <connection t1="SZ 65" t2="SZ 35"/>
+        <connection t1="SZ 65" t2="Colombia"/>
+        <connection t1="SZ 65" t2="Peru"/>
+        <connection t1="SZ 65" t2="Chile"/>
+        <connection t1="SZ 66" t2="Brazil"/>
+        <connection t1="SZ 66" t2="SZ 55"/>
+        <connection t1="SZ 66" t2="Argentia"/>
+        <connection t1="SZ 67" t2="SZ 56"/>
+        <connection t1="SZ 67" t2="SZ 55"/>
+        <connection t1="SZ 67" t2="SZ 66"/>
+        <connection t1="SZ 68" t2="SZ 46"/>
+        <connection t1="SZ 68" t2="Itlian East Africa"/>
+        <connection t1="SZ 68" t2="Kenya"/>
+        <connection t1="SZ 68" t2="Mozambique"/>
+        <connection t1="SZ 68" t2="South Africa"/>
+        <connection t1="SZ 68" t2="Madagascar"/>
+        <connection t1="SZ 69" t2="SZ 47"/>
+        <connection t1="SZ 69" t2="SZ 46"/>
+        <connection t1="SZ 69" t2="SZ 60"/>
+        <connection t1="SZ 69" t2="SZ 68"/>
+        <connection t1="SZ 69" t2="Mauritius Islands"/>
+        <connection t1="SZ 70" t2="SZ 61"/>
+        <connection t1="SZ 70" t2="SZ 60"/>
+        <connection t1="SZ 70" t2="SZ 69"/>
+        <connection t1="SZ 70" t2="Seychelles"/>
+        <connection t1="SZ 71" t2="SZ 61"/>
+        <connection t1="SZ 71" t2="SZ 70"/>
+        <connection t1="SZ 71" t2="Western Australia"/>
+        <connection t1="SZ 72" t2="SZ 48"/>
+        <connection t1="SZ 72" t2="SZ 62"/>
+        <connection t1="SZ 72" t2="SZ 61"/>
+        <connection t1="SZ 72" t2="Queensland"/>
+        <connection t1="SZ 72" t2="SZ 71"/>
+        <connection t1="SZ 72" t2="Western Australia"/>
+        <connection t1="SZ 72" t2="Eastern Australia"/>
+        <connection t1="SZ 73" t2="SZ 52"/>
+        <connection t1="SZ 73" t2="SZ 63"/>
+        <connection t1="SZ 73" t2="New Hebrides"/>
+        <connection t1="SZ 73" t2="SZ 72"/>
+        <connection t1="SZ 74" t2="SZ 52"/>
+        <connection t1="SZ 74" t2="SZ 53"/>
+        <connection t1="SZ 74" t2="SZ 73"/>
+        <connection t1="SZ 75" t2="SZ 64"/>
+        <connection t1="SZ 75" t2="SZ 74"/>
+        <connection t1="SZ 76" t2="SZ 65"/>
+        <connection t1="SZ 76" t2="Argentia"/>
+        <connection t1="SZ 76" t2="Chile"/>
+        <connection t1="SZ 76" t2="SZ 66"/>
+        <connection t1="SZ 77" t2="SZ 66"/>
+        <connection t1="SZ 77" t2="SZ 67"/>
+        <connection t1="SZ 77" t2="Falkland Islands"/>
+        <connection t1="SZ 77" t2="SZ 76"/>
+        <connection t1="SZ 78" t2="SZ 67"/>
+        <connection t1="SZ 78" t2="South Georgia Island"/>
+        <connection t1="SZ 78" t2="SZ 77"/>
+        <connection t1="SZ 79" t2="Beligian Congo"/>
+        <connection t1="SZ 79" t2="SZ 56"/>
+        <connection t1="SZ 79" t2="Angola"/>
+        <connection t1="SZ 79" t2="SZ 67"/>
+        <connection t1="SZ 79" t2="South Africa"/>
+        <connection t1="SZ 79" t2="SZ 78"/>
+        <connection t1="SZ 80" t2="SZ 68"/>
+        <connection t1="SZ 80" t2="South Africa"/>
+        <connection t1="SZ 80" t2="Madagascar"/>
+        <connection t1="SZ 80" t2="SZ 79"/>
+        <connection t1="SZ 81" t2="SZ 69"/>
+        <connection t1="SZ 81" t2="SZ 68"/>
+        <connection t1="SZ 81" t2="Madagascar"/>
+        <connection t1="SZ 81" t2="SZ 80"/>
+        <connection t1="SZ 82" t2="SZ 69"/>
+        <connection t1="SZ 82" t2="SZ 70"/>
+        <connection t1="SZ 82" t2="SZ 81"/>
+        <connection t1="SZ 83" t2="SZ 71"/>
+        <connection t1="SZ 83" t2="SZ 70"/>
+        <connection t1="SZ 83" t2="Western Australia"/>
+        <connection t1="SZ 83" t2="Eastern Australia"/>
+        <connection t1="SZ 83" t2="SZ 82"/>
+        <connection t1="SZ 84" t2="Eastern Australia"/>
+        <connection t1="SZ 84" t2="SZ 83"/>
+        <connection t1="SZ 85" t2="SZ 73"/>
+        <connection t1="SZ 85" t2="SZ 74"/>
+        <connection t1="SZ 85" t2="SZ 72"/>
+        <connection t1="SZ 85" t2="New Zealand"/>
+        <connection t1="SZ 86" t2="SZ 74"/>
+        <connection t1="SZ 86" t2="SZ 85"/>
+        <connection t1="SZ 87" t2="SZ 75"/>
+        <connection t1="SZ 87" t2="SZ 86"/>
+        <connection t1="Malta" t2="SZ 28"/>
+        <connection t1="Windward Islands" t2="SZ 44"/>
+        <connection t1="Cap Verde Islands" t2="SZ 37"/>
+        <connection t1="Solomon Islands" t2="SZ 63"/>
+        <connection t1="Marshal Islands" t2="SZ 51"/>
+        <connection t1="Caroline Islands" t2="SZ 50"/>
+        <connection t1="Great Britain" t2="SZ 7"/>
+        <connection t1="Eastern United States" t2="Western United States"/>
+        <connection t1="Eastern United States" t2="Central Canada"/>
+        <connection t1="Central Canada" t2="Western Canada"/>
+        <connection t1="SZ 75" t2="SZ 65"/>
+        <connection t1="SZ 87" t2="SZ 76"/>
+        <connection t1="SZ 64" t2="SZ 65"/>
+        <connection t1="SZ 54" t2="SZ 35"/>
+    </map>
+    <resourceList>
+        <resource name="PUs"/>
+    </resourceList>
+    <playerList>
+        <player name="Germans" optional="true"/>
+        <player name="Japanese" optional="true"/>
+        <player name="British" optional="true"/>
+        <player name="USA" optional="true"/>
+        <player name="French" optional="true"/>
+        <player name="Russians" optional="true"/>
+        <player name="China" optional="true"/>
+        <alliance alliance="Axis" player="Germans"/>
+        <alliance alliance="Axis" player="Japanese"/>
+        <alliance alliance="Allies" player="British"/>
+        <alliance alliance="Allies" player="USA"/>
+        <alliance alliance="Allies" player="French"/>
+        <alliance alliance="Allies" player="Russians"/>
+        <alliance alliance="Allies" player="China"/>
+    </playerList>
+    <unitList>
+        <unit name="infantry"/>
+        <unit name="artillery"/>
+        <unit name="armour"/>
+        <unit name="fighter"/>
+        <unit name="bomber"/>
+        <unit name="transport"/>
+        <unit name="submarine"/>
+        <unit name="destroyer"/>
+        <unit name="cruiser"/>
+        <unit name="carrier"/>
+        <unit name="battleship"/>
+        <unit name="aaGun"/>
+        <unit name="factory"/>
+    </unitList>
+    <relationshipTypes>
+        <relationshipType name="Allied"/>
+        <relationshipType name="Neutral"/>
+        <relationshipType name="War"/>
+    </relationshipTypes>
+    <production>
+        <productionRule name="buyInfantry">
+            <cost quantity="3" resource="PUs"/>
+            <result quantity="1" resourceOrUnit="infantry"/>
+        </productionRule>
+        <productionRule name="buyArtillery">
+            <cost quantity="4" resource="PUs"/>
+            <result quantity="1" resourceOrUnit="artillery"/>
+        </productionRule>
+        <productionRule name="buyArmour">
+            <cost quantity="5" resource="PUs"/>
+            <result quantity="1" resourceOrUnit="armour"/>
+        </productionRule>
+        <productionRule name="buyFighter">
+            <cost quantity="10" resource="PUs"/>
+            <result quantity="1" resourceOrUnit="fighter"/>
+        </productionRule>
+        <productionRule name="buyBomber">
+            <cost quantity="12" resource="PUs"/>
+            <result quantity="1" resourceOrUnit="bomber"/>
+        </productionRule>
+        <productionRule name="buyTransport">
+            <cost quantity="7" resource="PUs"/>
+            <result quantity="1" resourceOrUnit="transport"/>
+        </productionRule>
+        <productionRule name="buySubmarine">
+            <cost quantity="6" resource="PUs"/>
+            <result quantity="1" resourceOrUnit="submarine"/>
+        </productionRule>
+        <productionRule name="buyDestroyer">
+            <cost quantity="8" resource="PUs"/>
+            <result quantity="1" resourceOrUnit="destroyer"/>
+        </productionRule>
+        <productionRule name="buyCruiser">
+            <cost quantity="12" resource="PUs"/>
+            <result quantity="1" resourceOrUnit="cruiser"/>
+        </productionRule>
+        <productionRule name="buyCarrier">
+            <cost quantity="14" resource="PUs"/>
+            <result quantity="1" resourceOrUnit="carrier"/>
+        </productionRule>
+        <productionRule name="buyBattleship">
+            <cost quantity="20" resource="PUs"/>
+            <result quantity="1" resourceOrUnit="battleship"/>
+        </productionRule>
+        <productionRule name="buyAaGun">
+            <cost quantity="6" resource="PUs"/>
+            <result quantity="1" resourceOrUnit="aaGun"/>
+        </productionRule>
+        <productionRule name="buyFactory">
+            <cost quantity="15" resource="PUs"/>
+            <result quantity="1" resourceOrUnit="factory"/>
+        </productionRule>
+        <productionFrontier name="production">
+            <frontierRules name="buyInfantry"/>
+            <frontierRules name="buyArtillery"/>
+            <frontierRules name="buyArmour"/>
+            <frontierRules name="buyFighter"/>
+            <frontierRules name="buyBomber"/>
+            <frontierRules name="buyTransport"/>
+            <frontierRules name="buySubmarine"/>
+            <frontierRules name="buyDestroyer"/>
+            <frontierRules name="buyCruiser"/>
+            <frontierRules name="buyCarrier"/>
+            <frontierRules name="buyBattleship"/>
+            <frontierRules name="buyAaGun"/>
+            <frontierRules name="buyFactory"/>
+        </productionFrontier>
+        <playerProduction frontier="production" player="Germans"/>
+        <playerProduction frontier="production" player="Japanese"/>
+        <playerProduction frontier="production" player="British"/>
+        <playerProduction frontier="production" player="USA"/>
+        <playerProduction frontier="production" player="French"/>
+        <playerProduction frontier="production" player="Russians"/>
+        <playerProduction frontier="production" player="China"/>
+    </production>
+    <propertyList>
+        <property editable="false" name="mapName" value="XenoGames World At War"/>
+        <property editable="true" name="Low Luck" value="false"/>
+        <property editable="true" name="Low Luck for AntiAircraft" value="false"/>
+        <property editable="true" name="Always on AA" value="false"/>
+        <property editable="true" name="Tech Development" value="false"/>
+        <property editable="true" name="Total Victory" value="false"/>
+        <property editable="true" name="Honorable Surrender" value="false"/>
+        <property editable="true" name="Projection of Power" value="false"/>
+        <property editable="false" name="Neutrals Are Impassable" value="true"/>
+        <property name="maxFactoriesPerTerritory" value="1"/>
+        <property editable="true" max="1000" min="0" name="Germans bid" value="0"/>
+        <property editable="true" max="1000" min="0" name="Japanese bid" value="0"/>
+        <property editable="true" max="1000" min="0" name="British bid" value="0"/>
+        <property editable="true" max="1000" min="0" name="USA bid" value="0"/>
+        <property editable="true" max="1000" min="0" name="French bid" value="0"/>
+        <property editable="true" max="1000" min="0" name="Russians bid" value="0"/>
+        <property editable="true" max="1000" min="0" name="China bid" value="0"/>
+    </propertyList>
+</game>

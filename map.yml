@@ -1,0 +1,3 @@
+map_name: World At War Xeno Games
+games:
+- {game_name: XenoGames World At War, file_name: xenogames_world_at_war.xml}

@@ -1,0 +1,7 @@
+Great Britain  (2773,1073) 
+Russia  (5717,1012) 
+France  (3051,1785) 
+Germany  (3604,1745) 
+Japan  (8625,2540) 
+Eastern United States  (515,2846) 
+French West Africa  (2643,4216) 
